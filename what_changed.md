@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW13 · rebuilt 28 Nov 23:16 UTC
+GW13 · rebuilt 29 Nov 05:13 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 Szoboszlai rose to £6.8m.
