@@ -1,8 +1,6 @@
 # FPL Scout — daily refresh
 
-GW13 · rebuilt 29 Nov 22:00 UTC
+GW13 · rebuilt 30 Nov 03:18 UTC
 
-- ⚠️ **Van Hecke** dropped out of the predicted XI.
-- 🔻 **Van Hecke** rating 10.0 → 6.4.
-- ⚠️ **Vuskovic** dropped out of the predicted XI.
-- 🔻 **Vuskovic** rating 9.1 → 5.9.
+- 📈 Evanilson rose to £6.7m (yours).
+- 📈 Van Hecke rose to £5.3m (yours).
