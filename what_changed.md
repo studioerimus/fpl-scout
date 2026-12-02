@@ -1,6 +1,8 @@
 # FPL Scout — daily refresh
 
-GW14 · rebuilt 02 Dec 00:59 UTC
+GW14 · rebuilt 02 Dec 22:34 UTC
 
-- ✅ **Vuskovic** back in the predicted XI.
-- 📈 Gibbs-White rose to £7.9m.
+- ⚠️ **Konsa** dropped out of the predicted XI.
+- 🔻 **Konsa** rating 9.0 → 5.4.
+- ⚠️ **Tavernier** dropped out of the predicted XI.
+- 🔻 **Tavernier** rating 10.0 → 6.3.
