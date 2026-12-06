@@ -2,10 +2,10 @@
   "playwright_import": "ok",
   "chromium_launch": "ok chromium",
   "rotowire_http": 200,
-  "rotowire_teams_seen": 20,
-  "lineups": "refreshed 20 teams",
+  "rotowire_teams_seen": 14,
+  "lineups": "refreshed 6 teams",
   "odds_key_present": true,
   "odds": "the-odds-api 7 matches",
   "fpl_cors": "absent",
-  "ts": "2026-12-06 01:25 UTC"
+  "ts": "2026-12-06 09:47 UTC"
 }

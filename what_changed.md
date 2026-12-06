@@ -1,9 +1,14 @@
 # FPL Scout — daily refresh
 
-GW15 · rebuilt 06 Dec 01:25 UTC
+GW15 · rebuilt 06 Dec 09:47 UTC
 
-- 📈 Szoboszlai rose to £6.9m.
-- 📈 Barnes rose to £6.4m (yours).
-- 📈 De Cuyper rose to £5.7m.
-- 📈 Hall rose to £5.2m (yours).
-- 📈 Rudoni rose to £5.1m.
+- 🔻 **Silva** rating 9.8 → 8.7.
+- 🔻 **Muharemović** rating 10.0 → 8.8.
+- 🔻 **Hill** rating 9.7 → 8.6.
+- 🔻 **Tavernier** rating 9.7 → 8.6.
+- 🔻 **B.Fernandes** rating 9.2 → 8.2.
+- 🔻 **Wirtz** rating 10.0 → 8.9.
+- 🔻 **Isak** rating 9.8 → 8.4.
+- 🔻 **Haaland** rating 9.6 → 8.3.
+- 🔻 **Calvert-Lewin** rating 10.0 → 8.6.
+- 🔻 **Thomas** rating 7.8 → 6.8.
