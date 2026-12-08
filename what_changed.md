@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW15 · rebuilt 08 Dec 09:33 UTC
+GW15 · rebuilt 08 Dec 21:50 UTC
 
-- 📈 Gibbs-White rose to £8.0m.
+- Nothing decision-relevant changed since yesterday.
