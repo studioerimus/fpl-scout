@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW15 · rebuilt 08 Dec 21:50 UTC
+GW15 · rebuilt 09 Dec 06:26 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 Lewis-Potter rose to £5.6m.
