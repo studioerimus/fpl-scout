@@ -1,5 +1,7 @@
 # FPL Scout — daily refresh
 
-GW15 · rebuilt 11 Dec 21:42 UTC
+GW15 · rebuilt 12 Dec 11:41 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 Cunha rose to £7.8m.
+- 📈 Vuskovic rose to £5.5m.
+- 📈 Verbruggen rose to £4.9m.
