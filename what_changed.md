@@ -1,8 +1,8 @@
 # FPL Scout — daily refresh
 
-GW16 · rebuilt 13 Dec 18:46 UTC
+GW16 · rebuilt 14 Dec 08:27 UTC
 
-- 🔻 **Jacquet** rating 9.9 → 8.5.
-- 🔻 **O.Dango** rating 9.2 → 7.7.
-- 🔻 **Wirtz** rating 10.0 → 8.7.
-- 🔻 **Haaland** rating 9.9 → 8.5.
+- 🔻 **Evanilson** rating 9.8 → 8.8.
+- 🔻 **N.Jackson** rating 9.4 → 8.4.
+- 📈 Calvert-Lewin rose to £6.4m.
+- 📈 Hill rose to £5.9m.
