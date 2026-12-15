@@ -1,8 +1,9 @@
 # FPL Scout — daily refresh
 
-GW16 · rebuilt 14 Dec 08:27 UTC
+GW16 · rebuilt 15 Dec 06:01 UTC
 
-- 🔻 **Evanilson** rating 9.8 → 8.8.
-- 🔻 **N.Jackson** rating 9.4 → 8.4.
-- 📈 Calvert-Lewin rose to £6.4m.
-- 📈 Hill rose to £5.9m.
+- 🔻 **Van Hecke** rating 10.0 → 8.5.
+- 🔻 **Konsa** rating 7.8 → 5.4.
+- 📈 Wirtz rose to £8.1m (yours).
+- 📈 Muharemović rose to £5.4m.
+- 📉 Konsa (yours) fell to £4.6m.
