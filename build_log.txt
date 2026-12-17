@@ -1,3 +1,3 @@
-Built 683 players | optimal GW16 xp(h3)=214.8 form 3-5-2 cost 91.7 | 830089 bytes
+Built 683 players | optimal GW16 xp(h3)=214.8 form 3-5-2 cost 91.7 | 830100 bytes
 
 --- stderr ---

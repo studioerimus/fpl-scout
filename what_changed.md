@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW16 · rebuilt 16 Dec 22:00 UTC
+GW16 · rebuilt 17 Dec 02:11 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 Ødegaard rose to £6.7m.
