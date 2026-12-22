@@ -1,5 +1,6 @@
 # FPL Scout — daily refresh
 
-GW17 · rebuilt 21 Dec 23:24 UTC
+GW17 · rebuilt 22 Dec 05:16 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 Verbruggen rose to £5.0m (yours).
+- 📉 Tavernier (yours) fell to £6.8m.
