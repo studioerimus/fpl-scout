@@ -1,3 +1,3 @@
-Built 686 players | optimal GW17 xp(h3)=220.1 form 3-5-2 cost 99.1 | 831904 bytes
+Built 686 players | optimal GW17 xp(h3)=219.8 form 3-5-2 cost 99.1 | 831879 bytes
 
 --- stderr ---
