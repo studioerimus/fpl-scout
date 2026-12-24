@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW17 · rebuilt 24 Dec 01:05 UTC
+GW17 · rebuilt 24 Dec 08:12 UTC
 
-- 📈 Gomez rose to £5.1m (yours).
+- Nothing decision-relevant changed since yesterday.
