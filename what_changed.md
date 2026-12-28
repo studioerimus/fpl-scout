@@ -1,5 +1,8 @@
 # FPL Scout — daily refresh
 
-GW18 · rebuilt 27 Dec 21:50 UTC
+GW18 · rebuilt 28 Dec 01:55 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- 📈 João Pedro rose to £7.7m.
+- 📈 Barnes rose to £6.7m.
+- 📈 Ajer rose to £4.8m (yours).
+- 📉 Gibbs-White (yours) fell to £7.9m.
