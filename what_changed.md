@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW18 · rebuilt 28 Dec 09:16 UTC
+GW18 · rebuilt 28 Dec 20:34 UTC
 
-- Nothing decision-relevant changed since yesterday.
+- ⚠️ **Dubravka** now INJ — was fine yesterday.
