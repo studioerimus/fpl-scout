@@ -1,5 +1,6 @@
 # FPL Scout — daily refresh
 
-GW18 · rebuilt 28 Dec 20:34 UTC
+GW18 · rebuilt 29 Dec 03:26 UTC
 
-- ⚠️ **Dubravka** now INJ — was fine yesterday.
+- 📈 Saliba rose to £6.0m.
+- 📈 Kayode rose to £4.6m.
