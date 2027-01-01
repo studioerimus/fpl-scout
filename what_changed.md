@@ -1,5 +1,5 @@
 # FPL Scout — daily refresh
 
-GW19 · rebuilt 01 Jan 17:54 UTC
+GW20 · rebuilt 01 Jan 23:11 UTC
 
 - Nothing decision-relevant changed since yesterday.
