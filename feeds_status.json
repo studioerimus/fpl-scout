@@ -2,10 +2,10 @@
   "playwright_import": "ok",
   "chromium_launch": "ok chromium",
   "rotowire_http": 200,
-  "rotowire_teams_seen": 40,
+  "rotowire_teams_seen": 38,
   "lineups": "loaded but 0 parsed, kept seeded",
   "odds_key_present": true,
   "odds": "the-odds-api 9 matches",
   "fpl_cors": "absent",
-  "ts": "2027-01-02 04:37 UTC"
+  "ts": "2027-01-02 11:55 UTC"
 }
